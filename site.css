@@ -1,0 +1,220 @@
+body { 
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+a {
+    background-color: rgb(199, 7, 7);
+    text-decoration: none;
+    color: white; 
+    padding: 8px 30px; 
+    border: 2px solid black;
+    margin: 10px 50px; 
+    font-family: "Bebas Neue";
+    font-size: 18px; 
+    text-align: center;
+    border-radius: 5px; 
+}
+a:hover{
+    background-color: rgb(255, 0, 0);
+
+}
+
+
+
+
+
+
+header {
+    background-color: rgb(189, 18, 18);
+    height: 60px; 
+    width: 100%;
+}
+
+#engajamento {
+    width: 550px; 
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 8px; 
+    margin-bottom: 32px;
+   
+    
+}
+
+#logo {
+    float: right;
+    margin-right: 60px; 
+    margin-top: 30px;
+    width: 250px; 
+    height: auto;
+}
+
+footer {
+    font-size: 18px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    position: sticky; 
+    color: #ffffff;
+    background-color: rgb(65, 62, 62); 
+    padding: 10px 0;
+}
+
+.t1 {
+    text-align: justify;
+    margin: 20px 15%;
+    font-size: 22px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #F2E205;
+    line-height: 1.8; 
+    line-height-step: 1.8;
+    margin-right: 20%;
+}
+
+.t2 {
+    text-align: justify;
+    margin: 20px 15%;
+    font-size: 22px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #F2E205;
+    line-height: 1.6; 
+    line-height-step: 1.8;
+    margin-right: 35%;
+}
+
+.titulo {
+    color: rgb(199, 7, 7);
+    font-size: 28px; 
+    margin-bottom: 15px; 
+    margin:5px 10%;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+
+#h {
+    margin-left: 25%;
+}
+
+form{
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 35%;
+    margin-right: 35%;
+    border-radius: 10px;
+    background-color: rgb(199, 7, 7);
+    color: #ffffff
+}
+
+#redeSocial{
+    float: right;
+    top: 20px;
+    right: 20px; 
+    font-size: 18px; 
+    text-align: right;
+    margin-top: 20%;
+    position: fixed;
+    background-color: #f2e2053a;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+    
+
+.redes{
+    display:block;
+    
+}
+
+#iContato{width: 550px; 
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 8px; 
+
+}
+
+#comercial {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.lista {
+    text-align: justify;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #F2E205;
+    line-height: 1.8;
+    width: 45%; 
+    margin-left: 5%; 
+    
+}
+
+iframe {
+    border: 0px;
+    margin: auto;
+    height: 400px;
+    width: 900px;
+    padding-right: 5%;
+    padding-top: 2%;
+    padding-bottom: 5.7%;
+}
+
+.t4 {
+    text-align: justify;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #F2E205;
+    line-height: 1.6;
+    line-height-step: 2;
+    width: 45%; 
+    margin-right: 5%; 
+    padding-left: 10px; 
+    margin-top: 3%;
+}
+
+.t3 {
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #F2E205;
+    margin: auto;
+    margin-bottom: 5px;
+    
+}
+
+.integrante {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 275px;
+}
+
+#pessoa {
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.logo2 {
+    text-align: center; /* Centraliza a logo */
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+#logo2 {
+    max-width: 250px; 
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+
+
